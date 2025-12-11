@@ -1,0 +1,67 @@
+# rutas.yml
+---
+ruta_raíz:
+    path:     /
+    controller: 'funcionHomePage'
+    methods:   [ GET ]
+
+ruta_user_list:
+    path:     /users
+    controller: 'funcionListadoUsuarios'
+    methods:
+      - GET
+
+ruta_user_show:
+    path:     /user/{id}
+    controller: 'funcionMostrarUsuario'
+    requirements:
+        id: '\d+'
+    methods:
+        - GET
+
+ruta_user_delete:
+    path: /user/delete/{id}
+    controller: 'funcionEliminarUsuario'
+    requirements:
+        id: '\d+'
+    methods: [GET]
+
+ruta_user_add:
+    path: /user/add
+    controller: 'funcionCrearUsuario'
+    methods: [GET]
+
+ruta_user_update:
+    path: /user/update/{id}
+    controller: 'funcionActualizarUsuario'
+    methods: [ GET ]
+
+ruta_result_list:
+    path: /results
+    controller: 'funcionListadoResultado'
+    methods: [ GET ]
+
+ruta_result_show:
+        path: /result/{id}
+        controller: 'funcionMostrarResultado'
+        requirements:
+            id: '\d+'
+        methods: [ GET ]
+
+ruta_result_delete:
+    path: /result/delete/{id}
+    controller: 'funcionEliminarResultado'
+    methods: [ GET ]
+
+ruta_resultado_add:
+    path: /result/add
+    controller: 'funcionCrearResultado'
+    methods: [GET]
+
+ruta_result_update:
+    path: /result/update/{id}
+    controller: 'funcionActualizarResultado'
+    requirements:
+        id: '\d+'
+    methods: [ GET ]
+
